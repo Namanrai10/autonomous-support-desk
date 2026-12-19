@@ -1,0 +1,14 @@
+{
+  "ticketId": "T-104",
+  "category": "billing",
+  "urgency": "urgent",
+  "confidence": 0.95,
+  "suggestedReply": "Sorry about the double charge. Under policy BILL-02, duplicate charges must be reviewed by our billing team, so I've sent your ticket there as urgent. Please reply with your transaction reference so they can check it quickly. Your refund is pending review and has not been issued yet.",
+  "needsHuman": true,
+  "escalationReason": "BILL-02: duplicate charge requires billing reviewer",
+  "sources": ["BILL-02"],
+  "destinationQueue": "billing_review",
+  "missingFields": ["transactionRef"],
+  "proposedActionStatus": "refund_pending_approval",
+  "reviewerSummary": "Customer reports a duplicate charge with registration closing in about 10 minutes. No transaction reference provided."
+}

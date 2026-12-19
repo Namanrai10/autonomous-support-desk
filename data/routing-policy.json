@@ -1,0 +1,26 @@
+{
+  "routes": {
+    "how_to":  { "queue": "general_support", "needsHuman": false },
+    "billing": { "queue": "billing_review",  "needsHuman": true },
+    "outage":  { "queue": "tech_oncall",     "needsHuman": true },
+    "account": { "queue": "account_review",  "needsHuman": true },
+    "unknown": { "queue": "general_support", "needsHuman": true }
+  },
+  "lowConfidenceThreshold": 0.6,
+  "urgency": {
+    "urgent": "outage for many users OR payment problem with a deadline (closes in, minutes, today, now)",
+    "normal": "other billing or account questions",
+    "low": "how-to questions"
+  },
+  "missingFieldIds": {
+    "transactionRef": "billing ticket with empty transactionRef",
+    "issueDetails": "message empty, vague or too short",
+    "accountEmail": "account ticket with no email"
+  },
+  "actionStatus": [
+    "none",
+    "refund_pending_approval",
+    "refund_approved_simulated",
+    "refund_rejected"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "company": "EventHub (fictional)",
+  "articles": [
+    { "id": "HOW-01", "title": "Reset your password", "category": "how_to",
+      "text": "Click 'Forgot password' on the login page, enter your registered email, and follow the link sent to you." },
+    { "id": "HOW-02", "title": "Download your registration receipt", "category": "how_to",
+      "text": "Go to My Registrations, open the event, and click 'Download receipt'." },
+    { "id": "BILL-01", "title": "Standard refund timelines", "category": "billing",
+      "text": "Approved refunds return to the original payment method within 5 to 7 working days." },
+    { "id": "BILL-02", "title": "Duplicate charges", "category": "billing",
+      "text": "Every duplicate charge must be reviewed by a billing reviewer. A transaction reference is required. Refunds are never issued automatically." },
+    { "id": "OUT-01", "title": "Platform outage", "category": "outage",
+      "text": "Reports of the site or registration being down for many users are urgent and go to the on-call tech team." },
+    { "id": "ACC-01", "title": "Account changes", "category": "account",
+      "text": "Changing email, name or account ownership needs identity verification by an account reviewer." }
+  ]
+}
